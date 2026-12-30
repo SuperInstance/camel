@@ -38,19 +38,16 @@ The `camel-verify` CLI wraps the same call (exit 0 accept, 1 reject, 2 usage/sch
   Python `hashlib` on all accepted pairs.
 - Canonical re-encode is byte-identical; digest stable across debug/release.
 
-## Why this name
+## Who it is for
 
-`camel` is the umbrella for the exact-2.5D line: `camel-exact` (kernel) and
-`camel-cam-core` (schema + verifier) are the same code split for composition; this
-crate is the one-stop, readable whole. Grabbing the short name while it was free.
+Verification of CAM pairs where a wrong accept costs a broken part: the predicates are exact
+over the rationals, so adversarial sketches that f64 predicates misclassify near tolerance
+boundaries are rejected or accepted with proof, never guessed. The verifier emits a content
+digest of the canonical encoding, so accept verdicts are reproducible across machines and
+reruns.
 
-## Honest demand statement
-
-No known external users. The demand thesis: ob-05 (outside CAD builder) found no
-shared exact scalar/predicate kernel in the estate [proved, CRITIQUE-ROLLUP.md:104];
-f64 predicates misclassify at 1e-9 tolerance on hostile sketches (the D1 invalid
-fixtures include such cases). If you need exact CAM *checking* with a reproducible
-certificate, this is for you; if you need generation/solving, that is not here yet.
+`camel` checks pairs; it does not generate or solve toolpaths. The schema is normative at
+`camel/cam-pair@0`.
 
 ## Limits
 
