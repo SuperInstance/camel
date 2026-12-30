@@ -59,7 +59,3 @@ reruns.
 ## License
 
 MIT OR Apache-2.0.
-
-## Conformance corpus
-
-`conformance/` carries the normative generator (`tools/gen_pairs.py`, stdlib Python, independent oracle), the P1/P2 fixture corpora (`fixtures/`, 480 + 240 held-out), and the schema spec (`SPEC.md`). 0 oracle-vs-verifier disagreements over the full corpus [measured, RESULTS-P2.md].
