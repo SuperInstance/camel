@@ -1,0 +1,33 @@
+camel/cam-pair@0
+id v0006
+depth 44/1
+limits 0/1 38/1 0/1 60/1 646/1 56
+stock
+0/1 0/1
+38/1 0/1
+38/1 60/1
+0/1 60/1
+end
+outline
+5/1 5/1
+33/1 5/1
+33/1 55/1
+5/1 55/1
+end
+hole
+11/1 11/1
+17/1 11/1
+17/1 17/1
+11/1 17/1
+end
+moves 4
+move cut 5/1 5/1 33/1 5/1 22/1 422/1
+move cut 33/1 5/1 33/1 55/1 44/1 125/1
+move cut 33/1 55/1 6/1 55/1 22/1 79/1
+move cut 5/1 55/1 5/1 5/1 0/1 517/1
+triggers 4
+trigger 0 act_3 -29
+trigger 1 act_2 -32
+trigger 2 act_0 -26
+trigger 3 act_1 -10
+digest e1310786490e3e4f909bedf0fd026a3bf67184158d2f893bd989f542e2bcabc1
