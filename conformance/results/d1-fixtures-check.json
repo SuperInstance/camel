@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "valid": 101,
+  "invalid": 122,
+  "invalid_families": {
+    "Schema": 10,
+    "ArithmeticOverflow": 8,
+    "DigestMismatch": 8,
+    "EmptyGeometry": 8,
+    "NonSimpleOutline": 8,
+    "MoveOutOfBounds": 8,
+    "HoleOutside": 8,
+    "Discontinuity": 8,
+    "FeedInvalid": 8,
+    "DepthInvalid": 8,
+    "CutOutsideStock": 8,
+    "CutInForbidden": 8,
+    "TriggerIndex": 8,
+    "TriggerLead": 8,
+    "TriggerDuplicate": 8
+  },
+  "golden_included": true,
+  "rust_vs_manifest": {
+    "checked": 223,
+    "false_accepts": 0,
+    "false_rejects": 0,
+    "code_mismatches": 0,
+    "digest_mismatches": 0,
+    "python_digest_ok": 101,
+    "python_digest_bad": 0,
+    "disagreements": [],
+    "verifier_exit": 1
+  },
+  "verdict": "pass"
+}

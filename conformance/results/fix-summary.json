@@ -1,0 +1,37 @@
+{
+  "chunks": 0,
+  "chunks_skipped_on_resume": 0,
+  "disagreement_classes": {},
+  "disagreement_records": [],
+  "disagreements": 0,
+  "families": {},
+  "fixture_replay": {
+    "differences": 0,
+    "fixtures": 720
+  },
+  "headline": {
+    "disagreement_classes": {},
+    "disagreements": 0,
+    "fixture_replay": {
+      "differences": 0,
+      "fixtures": 720
+    },
+    "pairs": 0,
+    "repro_files": 5,
+    "throughput_pairs_per_s": 0.0,
+    "wall_s": 0.0
+  },
+  "limits": [
+    "agreement on N generated pairs is evidence, not proof of equivalence",
+    "the corpus is generated, not adversarial to the Rust implementation's internal representation",
+    "non-UTF-8 input is outside the verifier API domain (verify_text takes &str)"
+  ],
+  "oracle_codes": {},
+  "oracle_vs_intent_mismatches": 0,
+  "pairs": 0,
+  "process_wall_s": 0.0,
+  "repro_files": 5,
+  "throughput_pairs_per_s": 0.0,
+  "topics": {},
+  "wall_s": 0.0
+}

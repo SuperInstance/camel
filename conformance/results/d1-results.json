@@ -1,0 +1,103 @@
+{
+  "task": "cam-03 (re-dispatch)",
+  "prompt": "P1 — camel-exact + camel-cam-core (D1 MVP)",
+  "date": "2026-12-29",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "cpu_model": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M",
+  "os": "Ubuntu 26.04.1 LTS (linux 6.18.58.1-microsoft-standard-WSL2 x64)",
+  "build": "release",
+  "fixtures": {
+    "valid": 101,
+    "valid_generated": 100,
+    "valid_golden": 1,
+    "valid_with_100_moves": 10,
+    "invalid": 122,
+    "invalid_families": 15,
+    "invalid_per_family_min": 8,
+    "manifest": "fixtures/manifest.tsv",
+    "cross_check": {
+      "checked": 223,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "code_mismatches": 0,
+      "digest_mismatches": 0,
+      "python_digest_ok": 101,
+      "python_digest_bad": 0
+    }
+  },
+  "tests_passed": {
+    "debug": 51,
+    "release": 51,
+    "failed": 0,
+    "tamper_cases": 22,
+    "in_test_generated_valid_pairs": 36
+  },
+  "golden_pair": {
+    "accepted": true,
+    "digest": "1bfe285084ddea5e1e03a8bcb095f28ffa9d8dcb67f6699376397e066aae0058",
+    "digest_matches_spec": true,
+    "bytes": 594,
+    "cli_exit": 0
+  },
+  "median_us": 43.5,
+  "p99_us": 69.5,
+  "iterations": 2000,
+  "warmup": 200,
+  "latency_fixture": "fixtures/valid/v1000.pair (100-move valid pair)",
+  "latency_range_us": {"v1000": [43.5, 69.5], "v1002": [44.4, 68.7], "v1007": [44.3, 62.0]},
+  "mutations_changed": 100,
+  "reencode_identical": true,
+  "sha256_vectors_ok": true,
+  "determinism": {
+    "generator_same_seed_identical": true,
+    "generator_seed_43_differs": true,
+    "test_suite_two_runs_identical": true,
+    "tree_digest_seed42": "d87163a97eeba8d2cbe55f175fcfbcb8f1ed986933db066b194a4d3557c31a91"
+  },
+  "cross_language_digest": {
+    "pairs_checked": 101,
+    "python_hashlib_equals_rust": true,
+    "includes_golden": true
+  },
+  "commands": [
+    "cargo test --workspace (debug)",
+    "cargo test --release --workspace",
+    "cargo clippy --all-targets -- -D warnings",
+    "cargo fmt --check",
+    "RUSTDOCFLAGS='-D warnings' cargo doc --no-deps",
+    "cargo build --release",
+    "python3 tools/gen_d1_fixtures.py --seed 42 --out fixtures --verifier target/release/camel-verify --report results/d1-fixtures-check.json",
+    "./target/release/bench-verify --warmup 200 --iters 2000 fixtures/valid/v1000.pair",
+    "grep -rnE '\\bf(32|64)\\b' crates/*/src/  (expect: no matches)"
+  ],
+  "thresholds": {
+    "cargo_test_debug_release_green": {"threshold": "pass", "observed": "pass (51/51 both)"},
+    "clippy_clean": {"threshold": "pass", "observed": "pass"},
+    "fmt_clean": {"threshold": "pass", "observed": "pass"},
+    "doc_clean": {"threshold": "pass", "observed": "pass (RUSTDOCFLAGS='-D warnings'; cargo doc does not forward args after --)"},
+    "float_ban": {"threshold": "0 hits for \\bf(32|64)\\b in crates/*/src", "observed": "0 hits"},
+    "zero_deps": {"threshold": "camel-exact empty; camel-cam-core only camel-exact; no dev-deps", "observed": "pass"},
+    "tamper_suite": {"threshold": ">=15 cases, 100% rejected, 0 wrong codes", "observed": "22 cases, 22/22 rejected with expected primary code"},
+    "latency": {"threshold": "median <= 50 us, p99 <= 100 us, 100-move valid pair, release, >=1000 iters after >=100 warm-up", "observed": "median 43.5 us, p99 69.5 us (2000 iters, 200 warm-up)"},
+    "digest_reencode": {"threshold": "byte-identical 100/100 generated; single-byte mutation changes digest 100/100", "observed": "30/30 in-test re-encode identical; 100/100 sampled single-byte mutations change digest; 101/101 valid fixtures accepted (re-encode check is part of verify_text)"},
+    "sha256_vectors": {"threshold": "pass ('', 'abc', 56-byte, 1e6 x 'a')", "observed": "pass"},
+    "reproducibility": {"threshold": "two consecutive test-suite runs identical", "observed": "identical"}
+  },
+  "verdict": "pass",
+  "environment_notes": [
+    "[proved] rustc 1.99.1 miscompiles signed saturating_sub at the lower clamp: 0i64.saturating_sub(1) evaluates to -1 (wrapping behaviour); u32/usize variants are correct. Crate code avoids signed saturating_sub; digest.rs uses checked_mul. Workaround verified by direct probes."
+  ],
+  "kills_checked": {
+    "tampered_pair_accepted": "0 of 22 tamper cases; 0 of 122 invalid fixtures",
+    "valid_pair_rejected_wrong_code": "0 false rejects of 101 valid fixtures; 0 wrong primary codes of 122 invalid",
+    "float_or_unsafe_in_predicate": "none (forbid/deny lints + grep clean)",
+    "median_over_100us": "no (43.5 us); no check was dropped",
+    "digest_nondeterminism_or_cross_language_mismatch": "none (Python hashlib == Rust over 101 accepted pairs incl. golden)",
+    "non_fail_closed_overflow": "none by construction (all predicate ops checked; overflow -> ArithmeticOverflow)"
+  },
+  "prior_state": {
+    "found": "camel-exact crate (lib.rs, rat.rs, geom.rs; compiled, 0 tests), workspace Cargo.toml; no camel-cam-core, tools/, fixtures/, results/",
+    "decision": "kept prior camel-exact after logic review (continued-fraction Rat comparison, cross-cancellation mul, orient fast/reduced fallback all verified correct); added 16 unit tests; built everything else fresh"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "seed": 20261229,
+  "out": "camel/fixtures/heldout",
+  "valid": 120,
+  "invalid": 120,
+  "families": {
+    "ArithmeticOverflow": 8,
+    "CutInForbidden": 8,
+    "CutOutsideStock": 8,
+    "DepthInvalid": 8,
+    "DigestMismatch": 8,
+    "Discontinuity": 8,
+    "EmptyGeometry": 8,
+    "FeedInvalid": 8,
+    "HoleOutside": 8,
+    "MoveOutOfBounds": 8,
+    "NonSimpleOutline": 8,
+    "Schema": 8,
+    "TriggerDuplicate": 8,
+    "TriggerIndex": 8,
+    "TriggerLead": 8
+  },
+  "valid_families": {
+    "valid_100moves": 10,
+    "valid_clipped_lshape": 10,
+    "valid_clipped_notch": 10,
+    "valid_clipped_rect": 10,
+    "valid_rect_lshape": 30,
+    "valid_rect_notch": 20,
+    "valid_rect_rect": 30
+  },
+  "oracle_vs_manifest": {
+    "checked": 240,
+    "disagreements": []
+  },
+  "richness": {
+    "total": 120,
+    "with_hole": 108,
+    "with_forbidden": 90,
+    "with_trigger": 90,
+    "with_exactly_100_moves": 10,
+    "fraction_with_hole": 0.9,
+    "fraction_with_forbidden": 0.75,
+    "fraction_with_trigger": 0.75
+  },
+  "tree_digest": "b28f006f9b39af882981e4ebd2db4f0e28ffb59571f091af122302d1b0a7f6fb",
+  "determinism": {
+    "tree_digest": "b28f006f9b39af882981e4ebd2db4f0e28ffb59571f091af122302d1b0a7f6fb",
+    "runs": 3,
+    "identical": true,
+    "digests": [
+      "b28f006f9b39af882981e4ebd2db4f0e28ffb59571f091af122302d1b0a7f6fb",
+      "b28f006f9b39af882981e4ebd2db4f0e28ffb59571f091af122302d1b0a7f6fb",
+      "b28f006f9b39af882981e4ebd2db4f0e28ffb59571f091af122302d1b0a7f6fb"
+    ],
+    "seed_effect": {
+      "other_seed": 20261230,
+      "other_seed_digest": "16ad8ebd42bcf357dc6f0998c3169eb7a418db942c4ecbced79aad0397cac7fa",
+      "other_seed_digest_differs": true
+    }
+  },
+  "heldout": {
+    "seed": 20261229,
+    "valid": 120,
+    "invalid": 120,
+    "layout": [
+      "valid/<id>.pair",
+      "invalid/<id>.pair",
+      "manifest.tsv"
+    ]
+  },
+  "seed_effect": {
+    "seed_43_digest_differs": true,
+    "other_seed": 20261230,
+    "other_seed_digest": "16ad8ebd42bcf357dc6f0998c3169eb7a418db942c4ecbced79aad0397cac7fa"
+  },
+  "rust_vs_manifest": {
+    "checked": 240,
+    "false_accepts": 0,
+    "false_rejects": 0,
+    "code_mismatches": 0,
+    "digest_mismatches": 0,
+    "secondary_code_differences": 0,
+    "disagreements": []
+  },
+  "runtime_s": 7.385,
+  "python": "3.14.4",
+  "commands": [
+    "python3 camel/tools/gen_pairs.py --seed 20261229 --out camel/fixtures/heldout --valid 120 --invalid 120",
+    "cargo build --release --manifest-path camel/Cargo.toml",
+    "camel/target/release/camel-verify camel/fixtures/heldout/valid/v0000.pair camel/fixtures/heldout/invalid/i0000.pair"
+  ],
+  "thresholds": {
+    "min_valid": 100,
+    "min_invalid": 100,
+    "min_per_code": 8,
+    "min_rust_disagreements": 0,
+    "min_oracle_disagreements": 0,
+    "max_runtime_s": 120,
+    "min_fraction_with_hole": 0.8,
+    "min_fraction_with_forbidden": 0.5,
+    "min_fraction_with_trigger": 0.5,
+    "min_pairs_with_100_moves": 10
+  },
+  "checks": {
+    "valid_count": true,
+    "invalid_count": true,
+    "per_code_min_8": true,
+    "codes_covered": true,
+    "oracle_agreement": true,
+    "rust_agreement": true,
+    "determinism_identical": true,
+    "seed_changes_digest": true,
+    "runtime_under_120s": true,
+    "rich_holes": true,
+    "rich_forbidden": true,
+    "rich_triggers": true,
+    "rich_100_moves": true
+  },
+  "verdict": "pass"
+}

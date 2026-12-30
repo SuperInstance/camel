@@ -1,0 +1,104 @@
+{
+  "differences": 0,
+  "records": [
+    {
+      "difference": [],
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "verdict": "reject"
+      },
+      "repro": "results/repros/repro-11853676665e-rust_camel_cam_core.pair",
+      "rust": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      }
+    },
+    {
+      "difference": [],
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "verdict": "reject"
+      },
+      "repro": "results/repros/repro-924e2118b500-rust_camel_cam_core.pair",
+      "rust": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      }
+    },
+    {
+      "difference": [],
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "verdict": "reject"
+      },
+      "repro": "results/repros/repro-e1f5718b4cb1-grammar_does_not_decide.pair",
+      "rust": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      }
+    },
+    {
+      "difference": [],
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "verdict": "reject"
+      },
+      "repro": "results/repros/repro-e68fe3499efc-grammar_does_not_decide.pair",
+      "rust": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      }
+    },
+    {
+      "difference": [],
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "verdict": "reject"
+      },
+      "repro": "results/repros/repro-fb5adf399ba7-rust_camel_cam_core.pair",
+      "rust": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      }
+    }
+  ],
+  "repros": 5,
+  "root": "results/repros",
+  "verifier": "/home/proart/projects/tripartite-lfm/.research-cache/camel/target/release/camel-verify",
+  "verifier_stderr_head": "  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n"
+}

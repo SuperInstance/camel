@@ -1,0 +1,82 @@
+{
+  "chunk": 1,
+  "complete": true,
+  "disagreements": [],
+  "intent_mismatches": [],
+  "per_seed": 250,
+  "range": [
+    1000,
+    2000
+  ],
+  "seed_start": 101,
+  "stats": {
+    "codes": {
+      "ArithmeticOverflow": 28,
+      "CutInForbidden": 44,
+      "CutOutsideStock": 36,
+      "DepthInvalid": 52,
+      "DigestMismatch": 59,
+      "Discontinuity": 32,
+      "EmptyGeometry": 36,
+      "FeedInvalid": 76,
+      "HoleOutside": 32,
+      "MoveOutOfBounds": 36,
+      "NonSimpleOutline": 28,
+      "Schema": 221,
+      "TriggerDuplicate": 16,
+      "TriggerIndex": 16,
+      "TriggerLead": 24
+    },
+    "disagreement_classes": {},
+    "disagreements": 0,
+    "families": {
+      "boundary_area": 24,
+      "boundary_canon": 28,
+      "boundary_collinear": 16,
+      "boundary_limits": 32,
+      "boundary_rat": 28,
+      "boundary_tangency": 28,
+      "boundary_trigger": 44,
+      "corruption": 200,
+      "family_random_invalid": 200,
+      "family_random_valid": 200,
+      "mixed_semantic": 200
+    },
+    "oracle_vs_intent_mismatches": 0,
+    "pairs": 1000,
+    "topics": {
+      "canonical_form": 24,
+      "canonical_vs_bound": 4,
+      "collinear_continuation": 4,
+      "collinear_foldback": 12,
+      "corruption": 200,
+      "cut_crosses_stock": 4,
+      "cut_on_boundary": 8,
+      "cut_touch_forbidden": 16,
+      "denominator_grid": 4,
+      "empty_geometry": 4,
+      "family_random": 400,
+      "feed_limit_equal": 4,
+      "feed_limit_over": 4,
+      "lead_window_edge": 8,
+      "limits_equal_accept": 4,
+      "limits_equal_outside": 4,
+      "limits_sanity": 8,
+      "mixed_semantic": 200,
+      "rat_bound": 24,
+      "trigger_action": 8,
+      "trigger_duplicate": 4,
+      "trigger_index": 8,
+      "trigger_lead": 16,
+      "trigger_sorting": 8,
+      "zero_area_hole": 12,
+      "zero_area_stock": 8
+    },
+    "verdicts": {
+      "accept": 264,
+      "reject": 736
+    }
+  },
+  "verifier_stderr_head": "  [Schema] index 0: wrong or missing version line\n  [Schema] index 0: missing digest line\n  [MoveOutOfBounds] index 0: move to point (150/1, 50/1) outside limits rectangle\n  [Discontinuity] index 1: move 1 starts at (90/1, 10/1) but move 0 ended at (150/1, 50/1)\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [ArithmeticOverflow] index 0: rational 5000000000/1 exceeds RAT_LIMIT\n  [MoveOutOfBounds] index 0: move from point (18/1, 31/2) outside limits rectangle\n  [Schema] index 0: malformed 'triggers' line 'move cut 10/1 90/1 10/1 10/1 10/1 1200/1'\n  [Discontinuity] index 2: move 2 starts at (11/1, 11/1) but move 1 ended at (90/1, 90/1)\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the prefix\n  [Schema] index 0: limits: min_x > max_x\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the prefix\n  [FeedInvalid] index 0: cut feed 0/1 is not positive\n  [EmptyGeometry] index 0: outline has fewer than 3 points\n  [Schema] index 0: limits: max_feed must be > 0\n  [Schema] index 0: non-printable byte at line 15\n  [DepthInvalid] index 0: layer_z 11/1 outside [0, 10/1]\n  [NonSimpleOutline] index 0: outline polygon is not simple\n  [Schema] index 0: non-canonical rational '100/i'\n  [DepthInvalid] index 0: depth 0/1 is not positive\n  [DepthInvalid] index 0: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 1: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 2: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 3: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 5: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 6: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 7: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 8: layer_z 10/1 outside [0, 0/1]\n  [MoveOutOfBounds] index 9: move to point (95/1, 50/1) outside limits rectangle\n  [FeedInvalid] index 0: cut feed 5001/1 exceeds max_feed 5000/1\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the prefix\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 1: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 2: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 3: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 5: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 6: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 7: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 8: cut segment is not contained in the closed stock polygon\n  [HoleOutside] index 0: hole 0 vertex 0 is not strictly inside the outline\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the prefix\n  [CutInForbidden] index 0: cut segment intersects forbidden 0\n  [CutInForbidden] index 0: cut segment intersects hole 0\n  [CutInForbidden] index 1: cut segment intersects forbidden 0\n  [Discontinuity] index 1: move 1 starts at (51/1, 55/1) but move 0 ended at (50/1, 55/1)\n  [TriggerLead] index 0: trigger lead_ticks -1 outside [-0, 0]\n  [Schema] index 0: malformed 'id' line 'depth 10/1'\n  [HoleOutside] index 0: hole 0 vertex 0 is not strictly inside the outline\n  [FeedInvalid] index 0: cut feed 0/1 is not positive\n  [Schema] index 0: limits: min_x > max_x\n  [FeedInvalid] index 9: rapid move carries a numeric feed\n  [DepthInvalid] index 0: layer_z 11/1 outside [0, 10/1]\n  [ArithmeticOverflow] index 0: rational 2147483649/1 exceeds RAT_LIMIT\n  [Schema] index 0: expected section 'stock' at line 5, found Some(\"end\")\n  [FeedInvalid] index 0: cut move has feed '-'\n  [CutOutsideStock] index 5: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 6: cut segment is not contained in the closed stock polygon\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the",
+  "wall_s": 2.307
+}

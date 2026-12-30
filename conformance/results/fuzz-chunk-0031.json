@@ -1,0 +1,319 @@
+{
+  "chunk": 31,
+  "complete": true,
+  "disagreements": [
+    {
+      "chunk": 31,
+      "class": "VERIFIER_BUG",
+      "content_sha256_12": "924e2118b500",
+      "difference": [
+        "verdict",
+        "primary_code",
+        "code_multiset"
+      ],
+      "explanation": "camel-cam-core 0.1.1 disagrees with section 4.2 item 11 (cut containment) with a stock polygon that section 4.2 never requires to be simple; the Python oracle matches it (published crate NOT patched: root decides 0.1.2)",
+      "family": "boundary_stock",
+      "index": 407,
+      "intent": {
+        "code": "CutOutsideStock",
+        "verdict": "reject"
+      },
+      "note": "cut leaves a self-intersecting stock (midpoint outside) (nonsimple_stock_cut_exits)",
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      },
+      "reference": "section 4.2 item 11 (cut containment) with a stock polygon that section 4.2 never requires to be simple",
+      "repro": "results/repros/repro-924e2118b500-rust_camel_cam_core.pair",
+      "rust": {
+        "code": "-",
+        "codes": [],
+        "digest": "ff08a02fcbbfd637ddf896d1447f5b09ecbf1baa4c0b38ec83df6df86a797066",
+        "verdict": "accept"
+      },
+      "subtype": "rust_camel_cam_core",
+      "topic": "nonsimple_stock"
+    },
+    {
+      "chunk": 31,
+      "class": "AMBIGUOUS",
+      "content_sha256_12": "e68fe3499efc",
+      "difference": [
+        "verdict",
+        "primary_code",
+        "code_multiset"
+      ],
+      "explanation": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar; the oracle says reject/CutOutsideStock and the Rust verifier says accept/-, and the grammar does not decide which is right",
+      "family": "boundary_stock",
+      "index": 412,
+      "intent": {
+        "code": null,
+        "verdict": "reject"
+      },
+      "note": "cut through the crossing point of a self-intersecting stock (nonsimple_stock_cut_to_tip)",
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      },
+      "reference": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar",
+      "repro": "results/repros/repro-e68fe3499efc-grammar_does_not_decide.pair",
+      "rust": {
+        "code": "-",
+        "codes": [],
+        "digest": "d321800f58156de70827e61f3c2df33f3c7845ef64ee1feba146e57409fbbb8f",
+        "verdict": "accept"
+      },
+      "subtype": "grammar_does_not_decide",
+      "topic": "nonsimple_stock_ambiguous"
+    },
+    {
+      "chunk": 31,
+      "class": "AMBIGUOUS",
+      "content_sha256_12": "e1f5718b4cb1",
+      "difference": [
+        "verdict",
+        "primary_code",
+        "code_multiset"
+      ],
+      "explanation": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar; the oracle says reject/CutOutsideStock and the Rust verifier says accept/-, and the grammar does not decide which is right",
+      "family": "boundary_stock",
+      "index": 422,
+      "intent": {
+        "code": null,
+        "verdict": "reject"
+      },
+      "note": "cut along a star edge of a self-intersecting stock (nonsimple_stock_cut_along_edge)",
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      },
+      "reference": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar",
+      "repro": "results/repros/repro-e1f5718b4cb1-grammar_does_not_decide.pair",
+      "rust": {
+        "code": "-",
+        "codes": [],
+        "digest": "d684cffa7dea000d70c74486b16d08de1af830f5f0b6c876d5e83488963a1d1e",
+        "verdict": "accept"
+      },
+      "subtype": "grammar_does_not_decide",
+      "topic": "nonsimple_stock_ambiguous"
+    },
+    {
+      "chunk": 31,
+      "class": "VERIFIER_BUG",
+      "content_sha256_12": "fb5adf399ba7",
+      "difference": [
+        "verdict",
+        "primary_code",
+        "code_multiset"
+      ],
+      "explanation": "camel-cam-core 0.1.1 disagrees with section 4.2 item 11 (cut containment) with a stock polygon that section 4.2 never requires to be simple; the Python oracle matches it (published crate NOT patched: root decides 0.1.2)",
+      "family": "boundary_stock",
+      "index": 907,
+      "intent": {
+        "code": "CutOutsideStock",
+        "verdict": "reject"
+      },
+      "note": "cut leaves a self-intersecting stock (midpoint outside) (nonsimple_stock_cut_exits)",
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      },
+      "reference": "section 4.2 item 11 (cut containment) with a stock polygon that section 4.2 never requires to be simple",
+      "repro": "results/repros/repro-fb5adf399ba7-rust_camel_cam_core.pair",
+      "rust": {
+        "code": "-",
+        "codes": [],
+        "digest": "7a04e9098d35ed7ac7fb8ad1c6c7f887b8aadd732b02b3248f937314654547de",
+        "verdict": "accept"
+      },
+      "subtype": "rust_camel_cam_core",
+      "topic": "nonsimple_stock"
+    },
+    {
+      "chunk": 31,
+      "class": "AMBIGUOUS",
+      "content_sha256_12": "e68fe3499efc",
+      "difference": [
+        "verdict",
+        "primary_code",
+        "code_multiset"
+      ],
+      "explanation": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar; the oracle says reject/CutOutsideStock and the Rust verifier says accept/-, and the grammar does not decide which is right",
+      "family": "boundary_stock",
+      "index": 912,
+      "intent": {
+        "code": null,
+        "verdict": "reject"
+      },
+      "note": "cut through the crossing point of a self-intersecting stock (nonsimple_stock_cut_to_tip)",
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      },
+      "reference": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar",
+      "repro": "results/repros/repro-e68fe3499efc-grammar_does_not_decide.pair",
+      "rust": {
+        "code": "-",
+        "codes": [],
+        "digest": "d321800f58156de70827e61f3c2df33f3c7845ef64ee1feba146e57409fbbb8f",
+        "verdict": "accept"
+      },
+      "subtype": "grammar_does_not_decide",
+      "topic": "nonsimple_stock_ambiguous"
+    },
+    {
+      "chunk": 31,
+      "class": "AMBIGUOUS",
+      "content_sha256_12": "e1f5718b4cb1",
+      "difference": [
+        "verdict",
+        "primary_code",
+        "code_multiset"
+      ],
+      "explanation": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar; the oracle says reject/CutOutsideStock and the Rust verifier says accept/-, and the grammar does not decide which is right",
+      "family": "boundary_stock",
+      "index": 922,
+      "intent": {
+        "code": null,
+        "verdict": "reject"
+      },
+      "note": "cut along a star edge of a self-intersecting stock (nonsimple_stock_cut_along_edge)",
+      "oracle": {
+        "code": "CutOutsideStock",
+        "codes": [
+          "CutOutsideStock"
+        ],
+        "digest": null,
+        "verdict": "reject"
+      },
+      "reference": "section 4.2 item 11; the interior of a self-intersecting stock polygon is not defined by the grammar",
+      "repro": "results/repros/repro-e1f5718b4cb1-grammar_does_not_decide.pair",
+      "rust": {
+        "code": "-",
+        "codes": [],
+        "digest": "d684cffa7dea000d70c74486b16d08de1af830f5f0b6c876d5e83488963a1d1e",
+        "verdict": "accept"
+      },
+      "subtype": "grammar_does_not_decide",
+      "topic": "nonsimple_stock_ambiguous"
+    }
+  ],
+  "intent_mismatches": [],
+  "per_seed": 500,
+  "range": [
+    31000,
+    32000
+  ],
+  "seed_start": 1,
+  "stats": {
+    "codes": {
+      "ArithmeticOverflow": 26,
+      "CutInForbidden": 38,
+      "CutOutsideStock": 44,
+      "DepthInvalid": 56,
+      "DigestMismatch": 54,
+      "Discontinuity": 36,
+      "EmptyGeometry": 24,
+      "FeedInvalid": 80,
+      "HoleOutside": 44,
+      "MoveOutOfBounds": 38,
+      "NonSimpleOutline": 28,
+      "Schema": 224,
+      "TriggerDuplicate": 14,
+      "TriggerIndex": 16,
+      "TriggerLead": 22
+    },
+    "disagreement_classes": {
+      "AMBIGUOUS": 4,
+      "VERIFIER_BUG": 2
+    },
+    "disagreements": 6,
+    "families": {
+      "boundary_area": 12,
+      "boundary_canon": 14,
+      "boundary_collinear": 8,
+      "boundary_digest": 6,
+      "boundary_hole": 10,
+      "boundary_int": 12,
+      "boundary_limits": 32,
+      "boundary_move": 6,
+      "boundary_order": 12,
+      "boundary_rat": 26,
+      "boundary_simple": 8,
+      "boundary_stock": 16,
+      "boundary_tangency": 14,
+      "boundary_trigger": 24,
+      "corruption": 200,
+      "family_random_invalid": 200,
+      "family_random_valid": 200,
+      "mixed_semantic": 200
+    },
+    "oracle_vs_intent_mismatches": 0,
+    "pairs": 1000,
+    "topics": {
+      "canonical_form": 12,
+      "canonical_vs_bound": 2,
+      "collinear_continuation": 2,
+      "collinear_foldback": 12,
+      "corruption": 200,
+      "counts": 4,
+      "cut_crosses_stock": 6,
+      "cut_on_boundary": 6,
+      "cut_touch_forbidden": 8,
+      "cut_zero_length": 2,
+      "denominator_grid": 2,
+      "digest_order": 6,
+      "empty_geometry": 2,
+      "family_random": 400,
+      "feed_limit_equal": 4,
+      "feed_limit_over": 4,
+      "hole_outside": 10,
+      "int_range": 12,
+      "layer_window": 4,
+      "lead_window_edge": 8,
+      "limits_equal_accept": 4,
+      "limits_equal_outside": 4,
+      "limits_sanity": 8,
+      "mixed_semantic": 200,
+      "nonsimple_stock": 6,
+      "nonsimple_stock_ambiguous": 4,
+      "rat_bound": 24,
+      "repeated_vertex": 2,
+      "section_order": 8,
+      "trigger_action": 6,
+      "trigger_duplicate": 2,
+      "trigger_index": 4,
+      "trigger_lead": 8,
+      "trigger_sorting": 4,
+      "zero_area_hole": 6,
+      "zero_area_stock": 4
+    },
+    "verdicts": {
+      "accept": 256,
+      "reject": 744
+    }
+  },
+  "verifier_stderr_head": "  [Schema] index 0: wrong or missing version line\n  [Schema] index 0: missing digest line\n  [MoveOutOfBounds] index 0: move to point (150/1, 50/1) outside limits rectangle\n  [Discontinuity] index 1: move 1 starts at (90/1, 10/1) but move 0 ended at (150/1, 50/1)\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [ArithmeticOverflow] index 0: rational 5000000000/1 exceeds RAT_LIMIT\n  [MoveOutOfBounds] index 0: move from point (7/1, 57/5) outside limits rectangle\n  [Schema] index 0: malformed 'moves' line 'end'\n  [Discontinuity] index 2: move 2 starts at (11/1, 11/1) but move 1 ended at (90/1, 90/1)\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the prefix\n  [Schema] index 0: limits: min_x > max_x\n  [Schema] index 0: malformed 'id' line 'depth 10/1'\n  [FeedInvalid] index 0: cut feed 0/1 is not positive\n  [EmptyGeometry] index 0: outline has fewer than 3 points\n  [Schema] index 0: limits: max_feed must be > 0\n  [Schema] index 0: non-printable byte at line 19\n  [DepthInvalid] index 0: layer_z 11/1 outside [0, 10/1]\n  [NonSimpleOutline] index 0: outline polygon is not simple\n  [Schema] index 0: malformed 'moves' line 'hope'\n  [DepthInvalid] index 0: depth 0/1 is not positive\n  [DepthInvalid] index 0: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 1: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 2: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 3: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 5: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 6: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 7: layer_z 10/1 outside [0, 0/1]\n  [DepthInvalid] index 8: layer_z 10/1 outside [0, 0/1]\n  [MoveOutOfBounds] index 9: move to point (95/1, 50/1) outside limits rectangle\n  [FeedInvalid] index 0: cut feed 1201/1 exceeds max_feed 1200/1\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the prefix\n  [CutOutsideStock] index 0: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 1: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 2: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 3: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 5: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 6: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 7: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 8: cut segment is not contained in the closed stock polygon\n  [HoleOutside] index 0: hole 0 vertex 0 is not strictly inside the outline\n  [Schema] index 0: malformed move line 'triggers 1'\n  [CutInForbidden] index 0: cut segment intersects forbidden 0\n  [CutInForbidden] index 0: cut segment intersects hole 0\n  [CutInForbidden] index 1: cut segment intersects forbidden 0\n  [Discontinuity] index 1: move 1 starts at (51/1, 55/1) but move 0 ended at (50/1, 55/1)\n  [TriggerLead] index 0: trigger lead_ticks -1 outside [-0, 0]\n  [Schema] index 0: malformed 'id' line 'depth 10/1'\n  [HoleOutside] index 0: hole 0 vertex 0 is not strictly inside the outline\n  [FeedInvalid] index 0: cut feed 0/1 is not positive\n  [Schema] index 0: limits: min_x > max_x\n  [FeedInvalid] index 9: rapid move carries a numeric feed\n  [DepthInvalid] index 0: layer_z 11/1 outside [0, 10/1]\n  [ArithmeticOverflow] index 0: rational 2147483649/1 exceeds RAT_LIMIT\n  [Schema] index 0: expected section 'stock' at line 5, found Some(\"end\")\n  [FeedInvalid] index 0: cut move has feed '-'\n  [CutOutsideStock] index 5: cut segment is not contained in the closed stock polygon\n  [CutOutsideStock] index 6: cut segment is not contained in the closed stock polygon\n  [DigestMismatch] index 0: recorded digest differs from recomputed SHA-256 of the prefix\n  [MoveOutOfBounds] index 0: move to point (150/1, 50/1) outside limits rectangle\n  [Discontinuity] index 1:",
+  "wall_s": 2.245
+}

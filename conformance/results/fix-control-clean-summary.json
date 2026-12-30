@@ -1,0 +1,92 @@
+{
+  "chunks": 2,
+  "chunks_skipped_on_resume": 0,
+  "disagreement_classes": {},
+  "disagreement_records": [],
+  "disagreements": 0,
+  "families": {
+    "boundary_area": 48,
+    "boundary_canon": 56,
+    "boundary_collinear": 32,
+    "boundary_limits": 64,
+    "boundary_rat": 56,
+    "boundary_tangency": 56,
+    "boundary_trigger": 88,
+    "corruption": 400,
+    "family_random_invalid": 400,
+    "family_random_valid": 400,
+    "mixed_semantic": 400
+  },
+  "fixture_replay": {
+    "differences": 0,
+    "fixtures": 720
+  },
+  "headline": {
+    "disagreement_classes": {},
+    "disagreements": 0,
+    "fixture_replay": {
+      "differences": 0,
+      "fixtures": 720
+    },
+    "pairs": 2000,
+    "repro_files": 5,
+    "throughput_pairs_per_s": 439.17,
+    "wall_s": 4.554
+  },
+  "limits": [
+    "agreement on N generated pairs is evidence, not proof of equivalence",
+    "the corpus is generated, not adversarial to the Rust implementation's internal representation",
+    "non-UTF-8 input is outside the verifier API domain (verify_text takes &str)"
+  ],
+  "oracle_codes": {
+    "ArithmeticOverflow": 56,
+    "CutInForbidden": 88,
+    "CutOutsideStock": 72,
+    "DepthInvalid": 104,
+    "DigestMismatch": 118,
+    "Discontinuity": 64,
+    "EmptyGeometry": 72,
+    "FeedInvalid": 152,
+    "HoleOutside": 64,
+    "MoveOutOfBounds": 72,
+    "NonSimpleOutline": 56,
+    "Schema": 442,
+    "TriggerDuplicate": 32,
+    "TriggerIndex": 32,
+    "TriggerLead": 48
+  },
+  "oracle_vs_intent_mismatches": 0,
+  "pairs": 2000,
+  "process_wall_s": 4.556,
+  "repro_files": 5,
+  "throughput_pairs_per_s": 439.17,
+  "topics": {
+    "canonical_form": 48,
+    "canonical_vs_bound": 8,
+    "collinear_continuation": 8,
+    "collinear_foldback": 24,
+    "corruption": 400,
+    "cut_crosses_stock": 8,
+    "cut_on_boundary": 16,
+    "cut_touch_forbidden": 32,
+    "denominator_grid": 8,
+    "empty_geometry": 8,
+    "family_random": 800,
+    "feed_limit_equal": 8,
+    "feed_limit_over": 8,
+    "lead_window_edge": 16,
+    "limits_equal_accept": 8,
+    "limits_equal_outside": 8,
+    "limits_sanity": 16,
+    "mixed_semantic": 400,
+    "rat_bound": 48,
+    "trigger_action": 16,
+    "trigger_duplicate": 8,
+    "trigger_index": 16,
+    "trigger_lead": 32,
+    "trigger_sorting": 16,
+    "zero_area_hole": 24,
+    "zero_area_stock": 16
+  },
+  "wall_s": 4.554
+}

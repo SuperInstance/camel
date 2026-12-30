@@ -1,0 +1,21 @@
+camel/cam-pair@0
+id b0001
+depth 10/1
+limits -20/1 20/1 -20/1 20/1 5000/1 64
+stock
+0/1 10/1
+-6/1 -8/1
+9/1 3/1
+-9/1 3/1
+6/1 -8/1
+end
+outline
+-20/1 -20/1
+20/1 -20/1
+20/1 20/1
+-20/1 20/1
+end
+moves 1
+move cut 9/1 3/1 -9/1 3/1 10/1 1200/1
+triggers 0
+digest d684cffa7dea000d70c74486b16d08de1af830f5f0b6c876d5e83488963a1d1e
