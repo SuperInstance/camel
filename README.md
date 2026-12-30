@@ -51,7 +51,7 @@ reruns.
 
 ## Limits
 
-- `no_std` core yes; the CLI and file example use std.
+- Host crate (std); the geometric kernel avoids all float types and could be carved to no_std in a future release.
 - Not a G-code/CL importer; pairs must be in `camel/cam-pair@0` text form.
 - `polygon_is_simple` takes the strict schema reading (collinear overlap is
   non-simple) — documented in `SPEC` at the repository root's docs.

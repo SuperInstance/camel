@@ -1,12 +1,22 @@
 [package]
 name = "camel"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2021"
 description = "Exact CAM pair verification in one crate: checked i128 rational geometry kernel (orient, intersection, point-in-polygon, simple-polygon) + camel/cam-pair@0 schema with canonical SHA-256 certificates and a pinned-order verifier. No floating point, no unsafe, zero dependencies."
 license = "MIT OR Apache-2.0"
 readme = "README.md"
-keywords = ["cam", "cad", "exact-arithmetic", "verification", "geometry"]
-categories = ["mathematics", "development-tools", "no-std"]
+keywords = [
+    "cad",
+    "cnc",
+    "manufacturing",
+    "toolpath",
+    "exact-arithmetic",
+]
+categories = [
+    "mathematics",
+    "development-tools",
+    "algorithms",
+]
 rust-version = "1.70"
 repository = "https://github.com/SuperInstance/camel"
 documentation = "https://docs.rs/camel"
